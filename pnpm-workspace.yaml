@@ -1,0 +1,5 @@
+# Settings only; this repo is a single package.
+# sharp and unrs-resolver install scripts aren't needed (Vercel optimizes images itself).
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens: the one place to change the site's look.
+ * Colors, fonts, radii and layout widths are CSS variables here, and
+ * `@theme inline` below turns them into Tailwind utilities
+ * (bg-brand, text-ink, text-muted, bg-surface, border-line, rounded-card,
+ * font-display, max-w-content ...). Components use those utilities only,
+ * never raw hex values, so a token change restyles the whole site.
+ */
+:root {
+  /* Brand */
+  --color-brand: #2f5d46;
+  --color-brand-strong: #1f3d2e;
+  --color-brand-contrast: #ffffff;
+  --color-accent: #c98a3d;
+
+  /* Surfaces and text */
+  --color-background: #fbfaf6;
+  --color-surface: #f1ede3;
+  --color-ink: #1c2420;
+  --color-muted: #5b6660;
+  --color-line: #e2ddd0;
+
+  /* Type: system stacks, so builds never fetch fonts from the network. */
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Shape and layout */
+  --radius-card: 1rem;
+  --radius-button: 999px;
+  --width-content: 72rem;
+  --section-space: 6rem;
+}
+
+@theme inline {
+  --color-brand: var(--color-brand);
+  --color-brand-strong: var(--color-brand-strong);
+  --color-brand-contrast: var(--color-brand-contrast);
+  --color-accent: var(--color-accent);
+  --color-background: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-ink: var(--color-ink);
+  --color-muted: var(--color-muted);
+  --color-line: var(--color-line);
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --radius-card: var(--radius-card);
+  --radius-button: var(--radius-button);
+  --container-content: var(--width-content);
+  --spacing-section: var(--section-space);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

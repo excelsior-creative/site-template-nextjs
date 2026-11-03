@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "type": "marketing_site",
+  "exceptions": [
+    {
+      "check": "sentry",
+      "reason": "Template repo: Sentry is added per client site at launch, with that site's own DSN",
+      "ref": "README.md"
+    },
+    {
+      "check": "playwright",
+      "reason": "Template repo: Site Studio's preview QA checks every change's pages in a browser; per-site Playwright smoke is added when a site needs it",
+      "ref": "README.md"
+    },
+    {
+      "check": "graphify",
+      "reason": "Template repo with a handful of files; generated sites set up indexing if they grow",
+      "ref": "README.md"
+    }
+  ]
+}

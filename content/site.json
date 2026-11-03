@@ -1,0 +1,42 @@
+{
+  "name": "Harbor & Pine",
+  "tagline": "Landscape design and garden care",
+  "description": "Harbor & Pine designs, builds and looks after gardens that feel good to live in, all year round.",
+  "url": "https://example.com",
+  "locale": "en",
+  "logo": {
+    "text": "Harbor & Pine",
+    "image": ""
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "headerCta": { "label": "Get a quote", "href": "/contact" },
+  "contact": {
+    "email": "hello@example.com",
+    "phone": "(555) 010-0199",
+    "address": ["120 Harbor Street", "Springfield, ST 00000"],
+    "hours": ["Monday to Friday: 8am to 5pm", "Saturday: by appointment"]
+  },
+  "social": [
+    { "label": "Instagram", "href": "https://instagram.com/" },
+    { "label": "Facebook", "href": "https://facebook.com/" }
+  ],
+  "footer": {
+    "blurb": "Thoughtful outdoor spaces for homes and small businesses since 2012.",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About", "href": "/about" },
+          { "label": "Services", "href": "/services" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ],
+    "legal": "All rights reserved."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "seo": {
+    "title": "Contact",
+    "description": "Get in touch with Harbor & Pine for a free design visit or a quote."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your garden",
+    "intro": "Send us a few lines about your space and what you'd like from it. We reply within one working day."
+  },
+  "emailButton": { "label": "Email us", "subject": "New project enquiry" },
+  "labels": {
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Studio",
+    "hours": "Hours"
+  },
+  "note": "Prefer to talk? Call us during office hours and ask for Sam."
+}

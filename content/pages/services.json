@@ -1,0 +1,57 @@
+{
+  "seo": {
+    "title": "Services",
+    "description": "Garden design, landscape builds and seasonal garden care."
+  },
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Everything your outdoor space needs",
+    "intro": "Pick one service or let us handle the whole thing. Every project starts with a free visit."
+  },
+  "services": [
+    {
+      "title": "Garden design",
+      "summary": "A clear plan for your space, drawn to scale with a planting list and budget.",
+      "points": [
+        "Site visit and survey",
+        "Concept and final plans",
+        "Planting schedule"
+      ]
+    },
+    {
+      "title": "Landscape builds",
+      "summary": "Patios, paths, beds, lighting and irrigation, built by our own crew.",
+      "points": [
+        "Hardscaping and paving",
+        "Drainage and irrigation",
+        "Outdoor lighting"
+      ]
+    },
+    {
+      "title": "Garden care",
+      "summary": "Regular visits to keep your garden healthy, tidy and growing the way it should.",
+      "points": [
+        "Seasonal pruning",
+        "Lawn and bed care",
+        "Spring and fall cleanups"
+      ]
+    }
+  ],
+  "process": {
+    "title": "How it works",
+    "steps": [
+      { "title": "Visit", "body": "We walk the site with you and listen." },
+      { "title": "Plan", "body": "You get a design and a fixed quote." },
+      {
+        "title": "Build",
+        "body": "Our crew builds it, usually in days, not weeks."
+      },
+      { "title": "Care", "body": "Optional seasonal visits keep it thriving." }
+    ]
+  },
+  "cta": {
+    "title": "Not sure where to start?",
+    "body": "Most people aren't. Book a free visit and we'll suggest the right mix.",
+    "button": { "label": "Talk to us", "href": "/contact" }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": "About us",
+    "description": "Meet the small team behind Harbor & Pine and how we work."
+  },
+  "hero": {
+    "eyebrow": "About",
+    "title": "A small team with dirt under our nails",
+    "intro": "Harbor & Pine started in 2012 with one truck and a lot of opinions about plants. Today we're a crew of twelve, and we still visit every site ourselves."
+  },
+  "story": {
+    "title": "Our story",
+    "image": {
+      "src": "/images/about.png",
+      "alt": "The Harbor & Pine crew planting a border",
+      "width": 1200,
+      "height": 900
+    },
+    "paragraphs": [
+      "We believe a good garden should be easy to love and easy to look after. That means choosing plants that suit the place, building paths and beds that hold up, and being honest about what upkeep a design will need.",
+      "Most of our work comes from neighbors of people we've worked for. We'd like to keep it that way."
+    ]
+  },
+  "values": {
+    "title": "What we care about",
+    "items": [
+      {
+        "title": "Plain answers",
+        "body": "Clear quotes, clear timelines and no surprises on the invoice."
+      },
+      {
+        "title": "Local and native",
+        "body": "Plants and materials sourced close to home whenever we can."
+      },
+      {
+        "title": "Respect for your home",
+        "body": "We protect what's there, clean up every day and leave it better."
+      }
+    ]
+  },
+  "team": {
+    "title": "The people you'll meet",
+    "members": [
+      { "name": "Sam Rivera", "role": "Founder and lead designer" },
+      { "name": "Alex Chen", "role": "Build crew lead" },
+      { "name": "Priya Nair", "role": "Garden care manager" }
+    ]
+  }
+}

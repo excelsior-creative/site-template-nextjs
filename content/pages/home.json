@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Landscape design and garden care",
+    "description": "Harbor & Pine designs, builds and maintains gardens for homes and small businesses."
+  },
+  "hero": {
+    "eyebrow": "Landscape design and garden care",
+    "title": "Gardens that feel good to live in",
+    "subtitle": "We design, build and look after outdoor spaces that work with your home, your climate and the way you actually spend your time.",
+    "primaryCta": { "label": "Get a free quote", "href": "/contact" },
+    "secondaryCta": { "label": "See our services", "href": "/services" },
+    "image": {
+      "src": "/images/hero.png",
+      "alt": "A planted garden path at golden hour",
+      "width": 1600,
+      "height": 1000
+    }
+  },
+  "features": {
+    "eyebrow": "Why Harbor & Pine",
+    "title": "One team from first sketch to first bloom",
+    "intro": "You work with the same small crew from the design visit to the seasonal check-ins.",
+    "items": [
+      {
+        "title": "Design that fits",
+        "body": "Plans drawn around your site, your budget and how much upkeep you want."
+      },
+      {
+        "title": "Built to last",
+        "body": "Native planting, good drainage and honest materials that age well."
+      },
+      {
+        "title": "Care all year",
+        "body": "Seasonal visits keep everything healthy, tidy and looking its best."
+      }
+    ]
+  },
+  "testimonial": {
+    "quote": "They turned a muddy backyard into the place we spend every evening. The crew was on time, tidy and genuinely cared about getting it right.",
+    "name": "Jordan Ellis",
+    "role": "Homeowner",
+    "image": {
+      "src": "/images/testimonial.png",
+      "alt": "Portrait of Jordan Ellis"
+    }
+  },
+  "cta": {
+    "title": "Ready to start on your garden?",
+    "body": "Tell us about your space and we'll set up a free design visit within a week.",
+    "button": { "label": "Book a design visit", "href": "/contact" }
+  }
+}
