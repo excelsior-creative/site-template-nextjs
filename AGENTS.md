@@ -63,6 +63,4 @@ that a component expects but the content file no longer has.
 
 ## Production releases
 
-ECS Site Studio publishes sites created from this template. When an approved
-change merges to `main`, Vercel automatically deploys it to production.
-Release-on-request mode for Site Studio sites is pending Brandon's decision.
+This is an ECS Site Studio site: merging to main deploys production automatically. Build-optimization Mode A (release on request) does not apply here by Brandon's decision of 2026-12-03 (EXC-4337/EXC-4339); do not add git.deploymentEnabled false or an ignoreCommand that skips main.
