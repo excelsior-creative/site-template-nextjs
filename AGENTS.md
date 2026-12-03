@@ -60,3 +60,10 @@ changing it.
 
 `pnpm lint` and `pnpm build` must pass. `pnpm typecheck` catches a JSON field
 that a component expects but the content file no longer has.
+
+## Production releases
+
+Release mode A disables Vercel Git deployments. To request a production
+release, send the project maintainer the target site and the merged commit SHA.
+An approved maintainer checks out that commit and runs `vercel deploy --prod`
+from the project root linked to that site.
