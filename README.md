@@ -43,7 +43,7 @@ pinned version from `package.json`).
 - Database: none
 - Lint/format: Biome
 - Hosting: ECS Site Studio publishes sites from this template. Merging to `main`
-  automatically deploys to production on Vercel. Release-on-request mode for
-  Site Studio sites is pending Brandon's decision. See [production releases](AGENTS.md#production-releases).
+  automatically deploys to production on Vercel. Site Studio sites are exempt
+  from build-optimization Mode A (release on request). See [production releases](AGENTS.md#production-releases).
 - Observability, E2E and Graphify: added per client site, not in the template
   (see `.excelsior/stack.json`)
