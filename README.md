@@ -45,3 +45,5 @@ pinned version from `package.json`).
 - Hosting: Vercel
 - Observability, E2E and Graphify: added per client site, not in the template
   (see `.excelsior/stack.json`)
+
+This temporary documentation change verifies the CI scope check for EXC-4339.
