@@ -60,3 +60,9 @@ changing it.
 
 `pnpm lint` and `pnpm build` must pass. `pnpm typecheck` catches a JSON field
 that a component expects but the content file no longer has.
+
+## Production releases
+
+ECS Site Studio publishes sites created from this template. When an approved
+change merges to `main`, Vercel automatically deploys it to production.
+Release-on-request mode for Site Studio sites is pending Brandon's decision.
