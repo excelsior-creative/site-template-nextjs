@@ -42,6 +42,6 @@ pinned version from `package.json`).
   needs a CMS)
 - Database: none
 - Lint/format: Biome
-- Hosting: Vercel
+- Hosting: Vercel. See [production releases and Site Studio previews](AGENTS.md#production-releases).
 - Observability, E2E and Graphify: added per client site, not in the template
   (see `.excelsior/stack.json`)
