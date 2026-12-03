@@ -63,10 +63,6 @@ that a component expects but the content file no longer has.
 
 ## Production releases
 
-Release mode A keeps production releases on request. Vercel Git builds run only
-on `ecs/*` branches so Site Studio can preview changes. A push to `main` runs
-CI and skips the Vercel build.
-
-To request a production release, send the project maintainer the target site and the merged commit SHA.
-An approved maintainer checks out that commit and runs `vercel deploy --prod`
-from the project root linked to that site.
+ECS Site Studio publishes sites created from this template. When an approved
+change merges to `main`, Vercel automatically deploys it to production.
+Release-on-request mode for Site Studio sites is pending Brandon's decision.
